@@ -1,7 +1,7 @@
 url: https://auth2.dominionsystems.com/v4/.well-known/openid-configuration
 status: up
 code: 200
-responseTime: 346
-lastUpdated: 2026-12-24T03:05:20.652Z
+responseTime: 209
+lastUpdated: 2026-12-25T02:57:08.039Z
 startTime: 2020-11-20T20:47:32.000Z
 generator: Upptime <https://github.com/upptime/upptime>
